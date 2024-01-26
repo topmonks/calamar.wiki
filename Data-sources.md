@@ -27,7 +27,7 @@ Calamar uses these data sources:
 
 [Source code](https://github.com/subsquid-labs/giant-squid-explorer)
 
-*Self-hosting guide available soon*
+[Self-hosting guide](https://github.com/subsquid-labs/giant-squid-explorer/blob/main/README.md)
 
 ### GiantSquid main
 
@@ -38,7 +38,7 @@ Calamar uses these data sources:
 
 [Source code](https://github.com/subsquid-labs/giant-squid-main)
 
-*Self-hosting guide available soon*
+[Self-hosting guide](https://gist.github.com/abernatskiy/68dd6237c2abdbb829563e07caa0c4fa)
 
 ### GiantSquid stats
 
